@@ -1,0 +1,31 @@
+
+#mainHeader {
+  background-color: #6a5acd;  #soft purple
+  color: Black;
+  padding: 25px;
+  text-align: center;
+  font-family: 'Trebuchet', sans-serif;
+  border-bottom: 4px solid #8d80df;
+}
+
+#aboutMe {
+  background-color: #f0f8ff;  
+  color: #003366;
+  padding: 20px;
+  border: 2px solid #3399ff;
+  border-radius: 8px;
+  margin: 20px;
+  font-family: 'Verdana', sans-serif;
+}
+
+
+#thankYou {
+  background-color: #ffe4b5;  
+  color: #663300;
+  padding: 20px;
+  border: 3px dashed #ff8c00;
+  border-radius: 10px;
+  margin: 20px;
+  font-family: 'Georgia', serif;
+  text-align: center;
+}
